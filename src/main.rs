@@ -19,9 +19,16 @@ use sigmaos_hyprctl::ipc;
 use std::path::PathBuf;
 use std::process::ExitCode;
 
+const USAGE: &str = "usage: hyprctl [--socket PATH] [--json] <request...>";
+
 fn usage() -> ! {
-    eprintln!("usage: hyprctl [--socket PATH] [--json] <request...>");
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
@@ -34,7 +41,7 @@ fn main() -> ExitCode {
         match a.as_str() {
             "--socket" => socket = it.next().map(PathBuf::from),
             "-j" | "--json" => json = true,
-            "-h" | "--help" => usage(),
+            "-h" | "--help" => help(),
             _ => words.push(a),
         }
     }
