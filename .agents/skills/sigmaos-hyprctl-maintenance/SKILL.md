@@ -1,6 +1,6 @@
 ---
 name: sigmaos-hyprctl-maintenance
-description: Maintain SigmaOS-hyprctl (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-hyprctl (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-hyprctl Maintenance & Parity Skill
