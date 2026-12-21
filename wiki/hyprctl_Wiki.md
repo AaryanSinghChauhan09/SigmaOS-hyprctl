@@ -1,6 +1,6 @@
 # SigmaOS-hyprctl Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Hyprland IPC socket client (hyprctl command model)
 
 ## Component contract
 
