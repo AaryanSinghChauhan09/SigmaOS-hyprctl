@@ -7,7 +7,7 @@ description = "Hyprland IPC socket client (hyprctl command model)"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-hyprctl"]
 depends_on = []
 
 [maturity]
