@@ -4,7 +4,7 @@ Hyprland IPC socket client (hyprctl command model)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-hyprctl`
 - **Maturity:** Implemented
 - **Language:** rust
 
