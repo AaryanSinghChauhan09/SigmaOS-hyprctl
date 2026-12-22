@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Hyprland IPC socket client (hyprctl command model).
+- **Description:** Hyprland IPC socket client (hyprctl command model)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-hyprctl` · Version `0.1.0` · Kind `compositor_tool` · Category `Display Server`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
